@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
-    int x,n,somme,cpt;
-    float moenne;
+    int x,n,somme,cpt,cpn;
+    float moyenne;
     do{
         printf("saisir n entiers:");
         scanf("%d", &n);
@@ -15,5 +15,10 @@ int main(){
             somme=somme+x;cpt++;
         }
     }
+    moyenne=somme/cpt;
+    if(x%2!=0){
+        somme=somme+x;cpn++;
+    }
+
     return 0;
 }
