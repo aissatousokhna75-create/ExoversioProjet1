@@ -18,7 +18,11 @@ int main(){
     moyenne=somme/cpt;
     if(x%2!=0){
         somme=somme+x;cpn++;
-    }
+         }
+
+        else
+            printf("nombre impaire");
+
 
     return 0;
 }
